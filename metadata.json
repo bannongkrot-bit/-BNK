@@ -1,0 +1,6 @@
+{
+  "name": "สมดุล — บันทึกน้ำหนักและส่วนสูง",
+  "description": "แอปพลิเคชันบันทึกและติดตามน้ำหนัก ส่วนสูง ค่าดัชนีมวลกาย (BMI) และกราฟแนวโน้มสุขภาพ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
